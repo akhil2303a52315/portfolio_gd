@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --color-emerald-accent: #10b981;
+  --color-emerald-glow: rgba(16, 185, 129, 0.15);
+}
+
+@layer base {
+  body {
+    @apply bg-[#050505] text-white antialiased;
+  }
+}
+
+@layer utilities {
+  .dot-grid {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+  
+  .glow-emerald {
+    box-shadow: 0 0 20px var(--color-emerald-glow);
+  }
+
+  .text-glow-emerald {
+    text-shadow: 0 0 10px var(--color-emerald-glow);
+  }
+}
