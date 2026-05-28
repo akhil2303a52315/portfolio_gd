@@ -23,7 +23,12 @@ export default function ExperienceEducation() {
               <div className="absolute -left-[37px] top-2 w-4 h-4 rounded-full bg-emerald-500 border-4 border-[#050505]" />
               <div className="text-xs font-bold text-emerald-500 uppercase tracking-widest mb-2">Jul 2024 — Sep 2024</div>
               <h3 className="text-2xl font-display font-bold mb-1">AI/ML Intern</h3>
-              <a href="#" className="inline-flex items-center gap-1.5 text-gray-400 hover:text-white transition-colors text-sm mb-4">
+              <a 
+                href="https://www.linkedin.com/posts/akhil-reddy-458a21292_aicteinternship-aicteneat-aicte-activity-7236251198348009473-YDxK/" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="inline-flex items-center gap-1.5 text-gray-400 hover:text-white transition-colors text-sm mb-4"
+              >
                 AICTE <ExternalLink size={14} />
               </a>
               <ul className="space-y-3">
@@ -67,7 +72,7 @@ export default function ExperienceEducation() {
               
               <div className="inline-flex items-center gap-3 px-4 py-2 rounded-xl bg-white/5 border border-white/10">
                 <GraduationCap className="text-emerald-500" size={18} />
-                <span className="text-sm font-bold">CGPA: 9.4 / 10</span>
+                <span className="text-sm font-bold">CGPA: 9.3 / 10</span>
               </div>
             </motion.div>
           </div>

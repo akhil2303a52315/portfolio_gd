@@ -28,10 +28,25 @@ export default function Contact() {
             Currently seeking internship opportunities in AI/ML. Feel free to reach out for collaborations or just a friendly tech chat.
           </motion.p>
 
-          <div className="space-y-6">
-            <ContactInfo icon={<Mail size={20} />} label="mutpurakhilreddy@gmail.com" href="mailto:mutpurakhilreddy@gmail.com" />
-            <ContactInfo icon={<Linkedin size={20} />} label="linkedin.com/in/akhil-reddy-458a21292" href="https://www.linkedin.com/in/akhil-reddy-458a21292/" />
-            <ContactInfo icon={<Phone size={20} />} label="+91 9440740189" href="tel:+919440740189" />
+          <div className="space-y-4">
+            <ContactInfo 
+              title="Email Address"
+              value="mutpurakhilreddy@gmail.com" 
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=Akhil%20Reddy%20%3Cmutpurakhilreddy%40gmail.com%3E" 
+              icon={<Mail size={20} />}
+            />
+            <ContactInfo 
+              title="LinkedIn Profile"
+              value="linkedin.com/in/akhil-reddy-458a21292" 
+              href="https://www.linkedin.com/in/akhil-reddy-458a21292/" 
+              icon={<Linkedin size={20} />}
+            />
+            <ContactInfo 
+              title="Phone Number"
+              value="+91 9440740189" 
+              href="tel:+919440740189" 
+              icon={<Phone size={20} />}
+            />
           </div>
         </div>
 
@@ -84,13 +99,23 @@ export default function Contact() {
   );
 }
 
-function ContactInfo({ icon, label, href }: { icon: ReactNode; label: string; href: string }) {
+function ContactInfo({ title, value, href, icon }: { title: string; value: string; href: string; icon: ReactNode }) {
+  const isTel = href.startsWith('tel:');
   return (
-    <a href={href} className="flex items-center gap-4 group">
-      <div className="w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-emerald-500 group-hover:bg-emerald-500 group-hover:text-black transition-all">
+    <motion.a 
+      href={href} 
+      target={isTel ? undefined : "_blank"} 
+      rel={isTel ? undefined : "noopener noreferrer"}
+      whileHover={{ x: 6 }}
+      className="flex items-center gap-4 group p-4 rounded-2xl bg-white/[0.01] border border-white/5 hover:bg-white/[0.03] hover:border-emerald-500/20 transition-all duration-300 cursor-pointer max-w-md w-full"
+    >
+      <div className="w-11 h-11 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-emerald-500 group-hover:bg-emerald-500 group-hover:text-black transition-all duration-300 shrink-0">
         {icon}
       </div>
-      <span className="text-gray-400 group-hover:text-white transition-colors">{label}</span>
-    </a>
+      <div className="flex flex-col min-w-0">
+        <span className="text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-0.5 group-hover:text-emerald-500 transition-colors duration-300">{title}</span>
+        <span className="text-sm font-medium text-gray-300 group-hover:text-white transition-colors duration-300 truncate">{value}</span>
+      </div>
+    </motion.a>
   );
 }

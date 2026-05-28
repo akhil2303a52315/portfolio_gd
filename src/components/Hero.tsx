@@ -20,10 +20,9 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.1 }}
-          className="text-6xl md:text-8xl font-display font-bold leading-[0.9] mb-8 max-w-4xl"
+          className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-display font-bold leading-tight mb-8 whitespace-nowrap"
         >
-          Mutpur Akhil <br />
-          <span className="text-white">Reddy</span>
+          Mutpur Akhil Reddy
         </motion.h1>
 
         <motion.p
@@ -32,7 +31,7 @@ export default function Hero() {
           transition={{ duration: 0.5, delay: 0.2 }}
           className="text-lg md:text-xl text-gray-400 max-w-2xl leading-relaxed mb-12"
         >
-          AI/ML Engineer specializing in deep learning, data analysis, and building intelligent systems. 
+          AI/ML Engineer specializing in machine learning, data analysis, and building intelligent systems. 
           Currently pursuing B.Tech in CSE (AI & ML) with a passion for transforming complex data into impactful real-world solutions.
         </motion.p>
 
@@ -45,7 +44,7 @@ export default function Hero() {
           <div className="flex items-center gap-4">
             <SocialLink href="https://github.com" icon={<Github size={20} />} />
             <SocialLink href="https://www.linkedin.com/in/akhil-reddy-458a21292/" icon={<Linkedin size={20} />} />
-            <SocialLink href="mailto:mutpurakhilreddy@gmail.com" icon={<Mail size={20} />} />
+            <SocialLink href="https://mail.google.com/mail/?view=cm&fs=1&to=Akhil%20Reddy%20%3Cmutpurakhilreddy%40gmail.com%3E" icon={<Mail size={20} />} />
           </div>
         </motion.div>
       </div>
@@ -57,6 +56,7 @@ export default function Hero() {
 }
 
 function SocialLink({ href, icon }: { href: string; icon: ReactNode }) {
+  const isGmailLink = href.includes('mail.google.com');
   return (
     <motion.a
       href={href}

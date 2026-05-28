@@ -15,7 +15,7 @@ const skillCategories = [
   {
     title: 'Platforms',
     icon: <Terminal className="text-emerald-500" size={24} />,
-    skills: ['Jupyter Notebook', 'VS Code', 'Scikit-learn', 'TensorFlow', 'Unity'],
+    skills: ['Jupyter Notebook', 'VS Code', 'Scikit-learn', 'TensorFlow'],
   },
   {
     title: 'Coursework',
